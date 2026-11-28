@@ -1,0 +1,10 @@
+{
+  "name": "KarigarAI",
+  "description": "AI Marketing Assistant and Real-Time Gemini Live Voice Coach for Indian Artisans — From Handmade to Market-Ready.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
