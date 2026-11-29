@@ -71,7 +71,10 @@ Then visit http://localhost:3000.
 - **Promotional Poster Studio**: Real-time HTML5 Canvas poster builder (`4:5` Instagram, `1:1` Square, `9:16` WhatsApp Status) across 4 curated artisan templates with 1080px PNG download (works fully offline without any API key).
 - **Gemini Live Voice Coach**: Real-time bidirectional voice coaching over WebSockets supporting **English**, **Hindi**, and **Hinglish**, with microphone mute, audio interruption, response replay, and live transcripts.
 
+
 ---
+
+
 
 ## Architecture & Endpoints
 
@@ -81,3 +84,21 @@ Then visit http://localhost:3000.
   - `GET /api/health` — Server status check
   - `POST /api/marketing-kit` — Multimodal marketing kit generation via `@google/genai`
   - `WS /ws/live` — Bidirectional 16kHz/24kHz PCM bridge to Gemini Live (`gemini-3.8-live`)
+ 
+
+
+## Project Information
+
+## Project Name: ** KarigarAI Voice Assistant 
+
+ Category: Artificial Intelligence | Social Impact | Digital Marketing
+
+Target Users: Indian artisans, potters, handloom weavers, jewellery makers and handicraft creators.
+
+## Our Mission
+
+To empower traditional Indian artisans with accessible AI tools, digital marketing support and multilingual voice assistance.
+
+### Hackathon
+
+Developed for the Scaler Flow Hackathon.
